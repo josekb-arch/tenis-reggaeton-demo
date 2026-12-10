@@ -109,7 +109,7 @@
         '<div class="card-media">' +
           '<img src="' + p.img + '-480.webp" srcset="' + p.img + '-480.webp 480w, ' + p.img + '-800.webp 800w" sizes="(min-width:1100px) 290px, (min-width:760px) 31vw, 47vw" width="480" height="480" loading="lazy" decoding="async" alt="' + p.n + '">' +
           '<span class="card-glow"></span>' +
-          '<span class="badge' + (total ? '' : ' out') + '">' + (total ? 'Disponible' : 'Agotado') + ' · ' + BRANCHES[state.branch] + '</span>' +
+          '<span class="badge' + (total ? '' : ' out') + '">' + (total ? 'Disponible' : 'Agotado') + '</span>' +
           '<button class="card-quick" type="button">Vista rápida</button>' +
         '</div>' +
         '<div class="card-body">' +

@@ -53,7 +53,7 @@ h1,h2,h3{margin:0;font-family:var(--display);font-weight:400;letter-spacing:.01e
 .hero{position:relative;overflow:hidden;padding:28px 0 0;isolation:isolate}
 .hero-bg{position:absolute;inset:0;z-index:-1;pointer-events:none}
 .hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse at 60% 40%,#000 20%,transparent 75%)}
-.hero-word{position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);font-family:var(--display);font-size:34vw;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px rgba(255,63,164,.28);letter-spacing:.02em;line-height:1}
+.hero-word{position:absolute;left:50%;top:78%;transform:translate(-50%,-50%);font-family:var(--display);font-size:34vw;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px rgba(255,63,164,.28);letter-spacing:.02em;line-height:1}
 .blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55}
 .blob-1{width:46vw;height:46vw;right:-12vw;top:-10vw;background:radial-gradient(circle,#ff3fa4 0%,transparent 70%)}
 .blob-2{width:40vw;height:40vw;left:-14vw;bottom:-16vw;background:radial-gradient(circle,#3ff0ff 0%,transparent 70%);opacity:.35}
@@ -121,7 +121,7 @@ h1,h2,h3{margin:0;font-family:var(--display);font-weight:400;letter-spacing:.01e
 .card:hover .card-glow{opacity:1}
 .card-quick{position:absolute;left:10px;right:10px;bottom:10px;z-index:2;background:var(--neon);color:#0a0a0d;border:0;border-radius:999px;padding:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;transform:translateY(140%);transition:transform .4s cubic-bezier(.2,.9,.2,1.1)}
 .card:hover .card-quick,.card:focus-within .card-quick{transform:none}
-.badge{position:absolute;top:10px;left:10px;z-index:2;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;padding:4px 8px;border-radius:999px;background:#0a0a0d;color:var(--neon);border:1px solid var(--neon)}
+.badge{position:absolute;top:10px;left:10px;z-index:2;white-space:nowrap;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;padding:4px 8px;border-radius:999px;background:#0a0a0d;color:var(--neon);border:1px solid var(--neon)}
 .badge.out{color:#ff7a7a;border-color:#ff7a7a}
 .card-body{padding:12px 12px 14px;display:grid;gap:6px}
 .p-brand{margin:0;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--pink);font-weight:700}
@@ -235,4 +235,9 @@ h1,h2,h3{margin:0;font-family:var(--display);font-weight:400;letter-spacing:.01e
 @media (min-width:1100px){
   .grid{grid-template-columns:repeat(4,1fr)}
   .hero-title{font-size:clamp(7rem,11.5vw,11rem)}
+}
+
+@media (max-width:759px){
+  .hero-word{top:auto;bottom:2%;font-size:30vw}
+  .hero-visual{padding-bottom:0}
 }
